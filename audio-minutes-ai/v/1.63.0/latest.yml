@@ -1,0 +1,8 @@
+version: 1.63.0
+files:
+  - url: 'https://github.com/syanao-coder/app-updates/releases/download/audio-minutes-ai-v1.63.0/audio-minutes-ai-setup-1.63.0.exe'
+    sha512: 6/p6tFSLoAaissso++uoenDX3LCUOFiU7bJo1zFzW252W8Kf6RETQsHRHqVBDGiL6t6w8O189LUjVE+JJC9k6w==
+    size: 127773164
+path: 'https://github.com/syanao-coder/app-updates/releases/download/audio-minutes-ai-v1.63.0/audio-minutes-ai-setup-1.63.0.exe'
+sha512: 6/p6tFSLoAaissso++uoenDX3LCUOFiU7bJo1zFzW252W8Kf6RETQsHRHqVBDGiL6t6w8O189LUjVE+JJC9k6w==
+releaseDate: '2026-12-20T01:29:43.277Z'
