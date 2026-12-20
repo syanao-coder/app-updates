@@ -4,7 +4,7 @@
   "versions": [
     {
       "version": "1.63.0",
-      "channel": "beta",
+      "channel": "stable",
       "date": "2026-12-20",
       "notes": "- 追加: Word の書体を14種に増やし、明朝・ゴシック・その他に分けて並べた（BIZ UDP明朝 Medium・ＭＳ Ｐ明朝・HG明朝E・ＭＳ Ｐゴシック・BIZ UDPゴシック・Meiryo UI・UD デジタル 教科書体 N-R を追加）\n- 追加: この PC に無い書体に「（この PC に無い）」と付け、選んだときは注意を出すようにした\n- 修正: 「BIZ UD明朝」を選んでも Word で別の書体になることがあった（Windows の書体名「BIZ UD明朝 Medium」に改めた。前に選んだ設定もそのまま使える）",
       "file": {
@@ -13,7 +13,8 @@
         "size": 127773164,
         "sha512": "6/p6tFSLoAaissso++uoenDX3LCUOFiU7bJo1zFzW252W8Kf6RETQsHRHqVBDGiL6t6w8O189LUjVE+JJC9k6w=="
       },
-      "signature": "SjbwaEmawj4/HglYrAB5nsNoizeugfWY/J7SjV1H7RTJq0aiKr5wyYuONGiq7KcFb0asUVBDpqv4TJah7rC1DA=="
+      "signature": "SjbwaEmawj4/HglYrAB5nsNoizeugfWY/J7SjV1H7RTJq0aiKr5wyYuONGiq7KcFb0asUVBDpqv4TJah7rC1DA==",
+      "promotedAt": "2026-12-20T06:52:52.854Z"
     },
     {
       "version": "1.62.0",
