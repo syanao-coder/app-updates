@@ -1,0 +1,21 @@
+{
+  "app": "usb-dac-player",
+  "format": 1,
+  "withdrawn": [],
+  "versions": [
+    {
+      "version": "1.5.12",
+      "channel": "beta",
+      "date": "2026-12-30",
+      "notes": "- 追加: アプリの中から新しい版に更新できるようにした（設定 → アプリ情報）\n- 追加: フォルダの一覧で、再生中のフォルダがいつも画面内に見えるようにした\n- 改善: MP3 などの圧縮音源は、ビット数の代わりに kbps を表示するようにした\n- 修正: 「曲の情報」のビットレートが、画像などの分だけ少し大きく出ていた",
+      "file": {
+        "name": "UsbDacPlayer-v1.5.12.apk",
+        "url": "https://github.com/syanao-coder/app-updates/releases/download/usb-dac-player-v1.5.12/UsbDacPlayer-v1.5.12.apk",
+        "size": 26680602,
+        "sha512": "WiaJ5ss1LRvIoevTjOZwgGJRkfJWQ9mdpwtNxfzseR8VBsT9VmVaUKTpbyzmNy0GlzNlOr9wOjF6X+oxF0M/gA=="
+      },
+      "signature": null,
+      "signedBy": "apk"
+    }
+  ]
+}
