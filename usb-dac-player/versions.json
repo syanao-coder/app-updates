@@ -4,6 +4,20 @@
   "withdrawn": [],
   "versions": [
     {
+      "version": "1.5.13",
+      "channel": "beta",
+      "date": "2026-12-31",
+      "notes": "- 追加: 再生画面のジャケットをダブルタップすると、音符の絵に切り替わるようにした（もう一度で戻る）",
+      "file": {
+        "name": "UsbDacPlayer-v1.5.13.apk",
+        "url": "https://github.com/syanao-coder/app-updates/releases/download/usb-dac-player-v1.5.13/UsbDacPlayer-v1.5.13.apk",
+        "size": 26680602,
+        "sha512": "iai0fbEHw698nLWp7YGB9PtX+7Gj76KUNt9HaB7MP7qTVppELLia/cCRTDY/1bNSEhceer+jhZFczRv3biB1sw=="
+      },
+      "signature": null,
+      "signedBy": "apk"
+    },
+    {
       "version": "1.5.12",
       "channel": "stable",
       "date": "2026-12-30",
