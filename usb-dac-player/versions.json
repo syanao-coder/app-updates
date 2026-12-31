@@ -5,7 +5,7 @@
   "versions": [
     {
       "version": "1.5.13",
-      "channel": "beta",
+      "channel": "stable",
       "date": "2026-12-31",
       "notes": "- 追加: 再生画面のジャケットをダブルタップすると、音符の絵に切り替わるようにした（もう一度で戻る）",
       "file": {
@@ -15,7 +15,8 @@
         "sha512": "iai0fbEHw698nLWp7YGB9PtX+7Gj76KUNt9HaB7MP7qTVppELLia/cCRTDY/1bNSEhceer+jhZFczRv3biB1sw=="
       },
       "signature": null,
-      "signedBy": "apk"
+      "signedBy": "apk",
+      "promotedAt": "2026-12-31T10:26:46Z"
     },
     {
       "version": "1.5.12",
